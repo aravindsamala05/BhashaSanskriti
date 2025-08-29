@@ -1,0 +1,26 @@
+{
+  "Telangana": {
+    "Hyderabad": [
+      "Hyderabadi Biryani - Famous layered rice dish",
+      "Double Ka Meetha - Bread pudding dessert"
+    ],
+    "Warangal": [
+      "Jonna Roti - Sorghum flatbread",
+      "Sajja Roti - Pearl millet flatbread"
+    ]
+  },
+  "Andhra Pradesh": {
+    "Visakhapatnam": [
+      "Gongura Pachadi - Tangy chutney",
+      "Pulihora - Tamarind rice"
+    ],
+    "Guntur": [
+      "Gongura Mutton - Mutton with sorrel leaves",
+      "Pesarattu - Green gram dosa"
+    ],
+    "Tirupati": [
+      "Laddu Prasadam - Temple sweet",
+      "Puliyodarai - Tamarind rice"
+    ]
+  }
+}

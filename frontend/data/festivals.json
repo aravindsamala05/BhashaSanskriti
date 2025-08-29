@@ -1,0 +1,29 @@
+{
+  "Telangana": {
+    "Hyderabad": [
+      "Bonalu - A traditional festival dedicated to Goddess Mahakali",
+      "Bathukamma - Floral festival celebrated by women",
+      "Diwali - Festival of lights celebrated across India"
+    ],
+    "Warangal": [
+      "Sammakka Saralamma Jatara - Tribal festival held every two years",
+      "Bathukamma - Floral festival",
+      "Dasara - Victory of good over evil"
+    ]
+  },
+  "Andhra Pradesh": {
+    "Visakhapatnam": [
+      "Makar Sankranti - Harvest festival",
+      "Ugadi - Telugu New Year",
+      "Diwali - Festival of lights"
+    ],
+    "Guntur": [
+      "Kanuma - Festival after Sankranti",
+      "Diwali - Festival of lights"
+    ],
+    "Tirupati": [
+      "Brahmotsavam - Annual temple festival at Tirumala",
+      "Ugadi - Telugu New Year"
+    ]
+  }
+}

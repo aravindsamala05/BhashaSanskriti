@@ -1,0 +1,16 @@
+speechrecognition
+googletrans==4.0.0-rc1
+gtts
+pydub
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+requests
+streamlit
+pillow
+langdetect
+python-dotenv
+pandas
+transformers>=4.41
+sentencepiece
